@@ -1,0 +1,14 @@
+[package]
+name = "maestro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+reth = { git = "https://github.com/paradigmxyz/reth.git" }
+reth-exex = { git = "https://github.com/paradigmxyz/reth.git" }
+reth-node-ethereum = { git = "https://github.com/paradigmxyz/reth.git" }
+reth-tracing = { git = "https://github.com/paradigmxyz/reth.git" }
+
+eyre = "0.6.12"
+futures-util = "0.3.31"
+
